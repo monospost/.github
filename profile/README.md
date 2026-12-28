@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../monospost-icon-light.svg">
-  <img src="../monospost-icon-dark.svg" alt="Monospost logo" width="96" height="96">
+  <source media="(prefers-color-scheme: dark)" srcset="../monospost-icon-dark.svg">
+  <img src="../monospost-icon-light.svg" alt="Monospost logo" width="96" height="96">
 </picture>
 
 # Monospost
