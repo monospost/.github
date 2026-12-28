@@ -1,7 +1,7 @@
 <div align="center">
 
 <picture>
-  <img src="monospost-icon-dark.svg" alt="Monospost logo" width="96" height="96">
+  <img src="../monospost-icon-dark.svg" alt="Monospost logo" width="96" height="96">
 </picture>
 
 # Monospost
